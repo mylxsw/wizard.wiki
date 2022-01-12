@@ -1,1 +1,21 @@
-Welcome to the wizard wiki!
+## 目录
+
+- [Docker compose up 启动失败解决方案](https://github.com/mylxsw/wizard/wiki/Docker-compose-up-%E5%90%AF%E5%8A%A8%E5%A4%B1%E8%B4%A5%E8%A7%A3%E5%86%B3%E6%96%B9%E6%A1%88)
+- [Docker 模式启动报错 500 问题排查](https://github.com/mylxsw/wizard/wiki/Docker-%E6%A8%A1%E5%BC%8F%E5%90%AF%E5%8A%A8%E6%8A%A5%E9%94%99-500-%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5)
+- [Markdown 扩展语法](https://github.com/mylxsw/wizard/wiki/Markdown-%E6%89%A9%E5%B1%95%E8%AF%AD%E6%B3%95)
+- [如何新增项目](https://github.com/mylxsw/wizard/wiki/%E5%A6%82%E4%BD%95%E6%96%B0%E5%A2%9E%E9%A1%B9%E7%9B%AE)
+- [开发计划](https://github.com/mylxsw/wizard/wiki/%E5%BC%80%E5%8F%91%E8%AE%A1%E5%88%92)
+- [开源文档管理系统 Wizard 1.2 发布](https://github.com/mylxsw/wizard/wiki/%E5%BC%80%E6%BA%90%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F-Wizard-1.2-%E5%8F%91%E5%B8%83)
+- [开源文档管理系统 Wizard 1.2.6 发布](https://github.com/mylxsw/wizard/wiki/%E5%BC%80%E6%BA%90%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F-Wizard-1.2.6-%E5%8F%91%E5%B8%83)
+- [接入 OpenLDAP 或者 ActiveDirectory](https://github.com/mylxsw/wizard/wiki/%E6%8E%A5%E5%85%A5-OpenLDAP-%E6%88%96%E8%80%85-ActiveDirectory)
+- [数据结构卡片展示支持](https://github.com/mylxsw/wizard/wiki/%E6%95%B0%E6%8D%AE%E7%BB%93%E6%9E%84%E5%8D%A1%E7%89%87%E5%B1%95%E7%A4%BA%E6%94%AF%E6%8C%81)
+- [文档差异对比以及历史文档](https://github.com/mylxsw/wizard/wiki/%E6%96%87%E6%A1%A3%E5%B7%AE%E5%BC%82%E5%AF%B9%E6%AF%94%E4%BB%A5%E5%8F%8A%E5%8E%86%E5%8F%B2%E6%96%87%E6%A1%A3)
+- [权限系统](https://github.com/mylxsw/wizard/wiki/%E6%9D%83%E9%99%90%E7%B3%BB%E7%BB%9F)
+- [框架页嵌入支持](https://github.com/mylxsw/wizard/wiki/%E6%A1%86%E6%9E%B6%E9%A1%B5%E5%B5%8C%E5%85%A5%E6%94%AF%E6%8C%81)
+- [流程图，序列图，饼图，Tex LaTex 科学公式支持](https://github.com/mylxsw/wizard/wiki/%E6%B5%81%E7%A8%8B%E5%9B%BE%EF%BC%8C%E5%BA%8F%E5%88%97%E5%9B%BE%EF%BC%8C%E9%A5%BC%E5%9B%BE%EF%BC%8CTex-LaTex-%E7%A7%91%E5%AD%A6%E5%85%AC%E5%BC%8F%E6%94%AF%E6%8C%81)
+- [系统定制配置](https://github.com/mylxsw/wizard/wiki/%E7%B3%BB%E7%BB%9F%E5%AE%9A%E5%88%B6%E9%85%8D%E7%BD%AE)
+- [表格类型文档支持](https://github.com/mylxsw/wizard/wiki/%E8%A1%A8%E6%A0%BC%E7%B1%BB%E5%9E%8B%E6%96%87%E6%A1%A3%E6%94%AF%E6%8C%81)
+- [隐藏功能使用说明](https://github.com/mylxsw/wizard/wiki/%E9%9A%90%E8%97%8F%E5%8A%9F%E8%83%BD%E4%BD%BF%E7%94%A8%E8%AF%B4%E6%98%8E)
+- [项目、文档管理功能说明](https://github.com/mylxsw/wizard/wiki/%E9%A1%B9%E7%9B%AE%E3%80%81%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E5%8A%9F%E8%83%BD%E8%AF%B4%E6%98%8E)
+- [项目开发注意事项](https://github.com/mylxsw/wizard/wiki/%E9%A1%B9%E7%9B%AE%E5%BC%80%E5%8F%91%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A1%B9)
+- [黑暗主题切换](https://github.com/mylxsw/wizard/wiki/%E9%BB%91%E6%9A%97%E4%B8%BB%E9%A2%98%E5%88%87%E6%8D%A2)
