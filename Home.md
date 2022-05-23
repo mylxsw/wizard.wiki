@@ -3,6 +3,7 @@
 - [Docker 模式启动报错 500 问题排查](https://github.com/mylxsw/wizard/wiki/Docker-%E6%A8%A1%E5%BC%8F%E5%90%AF%E5%8A%A8%E6%8A%A5%E9%94%99-500-%E9%97%AE%E9%A2%98%E6%8E%92%E6%9F%A5)
 - [Markdown 扩展语法](https://github.com/mylxsw/wizard/wiki/Markdown-%E6%89%A9%E5%B1%95%E8%AF%AD%E6%B3%95)
 - [如何新增项目](https://github.com/mylxsw/wizard/wiki/%E5%A6%82%E4%BD%95%E6%96%B0%E5%A2%9E%E9%A1%B9%E7%9B%AE)
+- [启用全文检索支持](https://github.com/mylxsw/wizard/wiki/%E5%90%AF%E7%94%A8%E5%85%A8%E6%96%87%E6%90%9C%E7%B4%A2%E5%8A%9F%E8%83%BD)
 - [开发计划](https://github.com/mylxsw/wizard/wiki/%E5%BC%80%E5%8F%91%E8%AE%A1%E5%88%92)
 - [开源文档管理系统 Wizard 1.2 发布](https://github.com/mylxsw/wizard/wiki/%E5%BC%80%E6%BA%90%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F-Wizard-1.2-%E5%8F%91%E5%B8%83)
 - [开源文档管理系统 Wizard 1.2.6 发布](https://github.com/mylxsw/wizard/wiki/%E5%BC%80%E6%BA%90%E6%96%87%E6%A1%A3%E7%AE%A1%E7%90%86%E7%B3%BB%E7%BB%9F-Wizard-1.2.6-%E5%8F%91%E5%B8%83)
